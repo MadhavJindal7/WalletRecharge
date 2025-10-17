@@ -1,0 +1,6 @@
+@WalletRSdotnet_HostAddress = http://localhost:5217
+
+GET {{WalletRSdotnet_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
